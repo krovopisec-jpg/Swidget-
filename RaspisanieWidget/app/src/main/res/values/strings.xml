@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Расписание</string>
+    <string name="widget_small_name">Расписание · маленький</string>
+    <string name="widget_medium_name">Расписание · средний</string>
+    <string name="widget_large_name">Расписание · большой</string>
+    <string name="widget_small_desc">Текущий урок и таймер</string>
+    <string name="widget_medium_desc">Текущий и следующий урок, конец уроков</string>
+    <string name="widget_large_desc">Все уроки дня с подсветкой текущего</string>
+</resources>
